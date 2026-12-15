@@ -1,0 +1,29 @@
+# Local archive
+/delete/
+/autonomous-logistics-robot.zip
+
+# ROS 2 and Python build output
+/build/
+/install/
+/log/
+__pycache__/
+*.py[cod]
+
+# ROS workspace output
+/software/ros2_ws/build/
+/software/ros2_ws/install/
+/software/ros2_ws/log/
+*.egg-info/
+
+# AutoCAD and Office temporary files
+*.[bB][aA][kK]
+*.[dD][wW][lL]
+*.[dD][wW][lL]2
+*.[lL][oO][gG]
+*.[tT][mM][pP]
+~$*
+
+# OS metadata
+Thumbs.db
+Desktop.ini
+.DS_Store
